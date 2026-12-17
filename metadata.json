@@ -1,0 +1,8 @@
+{
+  "name": "Swaya | Ethnic Wear in Bareilly",
+  "description": "Swaya is a luxury ethnic yet modern clothing boutique in Civil Lines, Bareilly offering royal sarees, bridal lehengas, designer suits, and contemporary dresses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
